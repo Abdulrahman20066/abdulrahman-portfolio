@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abdulrahman Muhammad Dauda | Full-Stack Web Developer</title>
+  <meta name="description" content="Portfolio of Abdulrahman Muhammad Dauda, a Full-Stack Web Developer with a Diploma in Computer Science, currently studying Cybersecurity at Federal University Dutse, Nigeria.">
+  <meta property="og:title" content="Abdulrahman Muhammad Dauda | Full-Stack Web Developer">
+  <meta property="og:description" content="Full-Stack Web Developer and Cybersecurity student in Nigeria.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#14243a">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a class="logo" href="#home" aria-label="Abdulrahman Muhammad Dauda, home"><span>AMD</span></a>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu"><span data-icon="menu"></span></button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#documents">Documents</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch to dark theme"><span data-icon="sun"></span></button>
+        <button class="btn btn-small" type="button" data-cv>Download CV</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="badge"><span class="dot"></span> Available for opportunities</p>
+          <h1>Abdulrahman <span class="accent">Muhammad Dauda</span></h1>
+          <p class="hero-role">Full-Stack Web Developer &middot; Cybersecurity Student</p>
+          <p class="lead">I build responsive, user-friendly web applications, and I am studying how to make them secure.</p>
+          <div class="actions">
+            <a class="btn" href="#projects">View My Projects</a>
+            <button class="btn btn-outline" type="button" data-cv>Download My CV</button>
+          </div>
+          <ul class="social" data-social></ul>
+        </div>
+        <div class="portrait">
+          <img data-photo src="assets/images/placeholder-profile.svg" alt="Abdulrahman Muhammad Dauda" width="420" height="500">
+          <div class="owner-only photo-controls">
+            <label class="btn btn-small btn-outline">Change photo
+              <input class="visually-hidden" id="photoInput" type="file" accept="image/jpeg,image/png">
+            </label>
+            <button class="btn btn-small btn-ghost" id="photoReset" type="button">Reset</button>
+            <p class="form-note" id="photoStatus" role="status">Preview only. See the README to make it permanent.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>Building for the web, learning to defend it</h2>
+        <div class="about-grid">
+          <img class="about-photo" data-photo src="assets/images/placeholder-profile.svg" alt="" width="320" height="380" loading="lazy">
+          <div class="prose">
+            <p>I am a Full-Stack Web Developer with a Diploma in Computer Science, currently pursuing studies in Cybersecurity at Federal University Dutse. I specialize in creating responsive, user-friendly and functional web applications using modern web technologies.</p>
+            <p>My Computer Science background gives me a grounding in how software works. I apply it across frontend development, backend development and database integration, building digital solutions that solve real-world problems.</p>
+            <p>My Cybersecurity studies feed directly into my development work. I am interested in web application security and secure coding, so that what I build is not only functional but also careful with people's data.</p>
+            <p>I am passionate about continuous learning and innovation, and I want to contribute to technology-driven organizations where I can grow as a developer with a security mindset.</p>
+          </div>
+          <dl class="card facts">
+            <div><dt>Name</dt><dd>Abdulrahman Muhammad Dauda</dd></div>
+            <div><dt>Profession</dt><dd>Full-Stack Web Developer</dd></div>
+            <div><dt>Qualification</dt><dd>Diploma in Computer Science</dd></div>
+            <div><dt>Current studies</dt><dd>Cybersecurity</dd></div>
+            <div><dt>Institution</dt><dd>Federal University Dutse</dd></div>
+            <div><dt>Level</dt><dd>200 Level</dd></div>
+            <div><dt>Location</dt><dd>Nigeria</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2>Tools and technologies</h2>
+        <div class="grid grid-3" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="filters" id="filters" role="group" aria-label="Filter projects by category"></div>
+        <div class="grid grid-3" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section section-alt">
+      <div class="container narrow">
+        <h2>Qualifications</h2>
+        <ol class="timeline">
+          <li class="card">
+            <span class="tag">Qualification obtained</span>
+            <h3>Diploma in Computer Science</h3>
+            <p>Federal Polytechnic Bauchi</p>
+          </li>
+          <li class="card">
+            <span class="tag tag-live">Currently studying</span>
+            <h3>Cybersecurity</h3>
+            <p>Federal University Dutse &middot; 200 Level</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- DOCUMENTS -->
+    <section id="documents" class="section">
+      <div class="container">
+        <h2>CV and certificates</h2>
+        <p class="notice owner-only">Editing view. Files you choose here stay in this browser tab only. They are <strong>not uploaded</strong> and disappear when you reload. PDF, JPG or PNG, up to 5&nbsp;MB.</p>
+        <div class="grid grid-2" id="documentGrid"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section section-alt">
+      <div class="container narrow">
+        <h2>Professional experience</h2>
+        <div class="card">
+          <h3>Freelance Web Developer</h3>
+          <ul class="checks">
+            <li>Designing responsive websites</li>
+            <li>Developing frontend interfaces</li>
+            <li>Integrating backend functionality</li>
+            <li>Connecting databases</li>
+            <li>Building and maintaining web applications</li>
+            <li>Deploying websites</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <div class="container">
+        <h2>What I can do for you</h2>
+        <div class="grid grid-4" id="serviceGrid"></div>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section id="why" class="section section-alt">
+      <div class="container">
+        <h2>What you can expect</h2>
+        <div class="grid grid-4" id="whyGrid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2>Hire me</h2>
+          <p class="lead">Have a role, an internship or a website project? Tell me about it.</p>
+          <ul class="contact-list" id="contactList"></ul>
+          <button class="btn btn-outline" id="hireBtn" type="button">Interested in Hiring Me?</button>
+        </div>
+        <form class="card form" id="contactForm" novalidate>
+          <label>Full name<input name="name" autocomplete="name" required></label>
+          <label>Company name <small>(optional)</small><input name="company" autocomplete="organization"></label>
+          <label>Email address<input name="email" type="email" autocomplete="email" required></label>
+          <label>Subject<input name="subject" required></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="btn" type="submit">Let's Work Together</button>
+          <p class="form-note">This opens your email app with the message filled in. Nothing is sent until you press send there.</p>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-name">Abdulrahman Muhammad Dauda</p>
+      <p>Full-Stack Web Developer &middot; Cybersecurity Student</p>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li>
+        <li><a href="#documents">Documents</a></li><li><a href="#contact">Contact</a></li>
+      </ul>
+      <ul class="social" data-social></ul>
+      <p>&copy; <span id="year"></span> Abdulrahman Muhammad Dauda</p>
+    </div>
+  </footer>
+
+  <a class="to-top" id="toTop" href="#home" aria-label="Back to top"><span data-icon="up"></span></a>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="js/projects.js"></script>
+  <script src="js/documents.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
